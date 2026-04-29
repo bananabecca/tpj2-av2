@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://bgamo4rl87d6f"]
+
+[ext_resource type="Script" uid="uid://tom6gb7bk5mv" path="res://pitiza.gd" id="1_gp2hl"]
+[ext_resource type="PackedScene" uid="uid://byq1jxlr0ebvd" path="res://pizza.fbx" id="2_gp2hl"]
+
+[node name="Node3D" type="Node3D" unique_id=337118694]
+
+[node name="CharacterBody3D" type="CharacterBody3D" parent="." unique_id=100909349]
+script = ExtResource("1_gp2hl")
+
+[node name="pizza" parent="CharacterBody3D" unique_id=505935552 instance=ExtResource("2_gp2hl")]
